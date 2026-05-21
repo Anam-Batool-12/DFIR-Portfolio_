@@ -1,0 +1,3 @@
+[2026-05-21 07:49:58]  ALERT: File tampered!
+monitored_files/config.txt: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
