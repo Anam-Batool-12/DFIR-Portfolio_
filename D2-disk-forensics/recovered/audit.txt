@@ -1,0 +1,21 @@
+Foremost version 1.5.7 by Jesse Kornblum, Kris Kendall, and Nick Mikus
+Audit File
+
+Foremost started at Fri Jun  5 05:31:11 2026
+Invocation: foremost -i forensic_image.img -o recovered/ 
+Output directory: /home/kali/projects/D2-disk-forensics/recovered
+Configuration file: /etc/foremost.conf
+------------------------------------------------------------------
+File: forensic_image.img
+Start: Fri Jun  5 05:31:11 2026
+Length: 50 MB (52428800 bytes)
+ 
+Num	 Name (bs=512)	       Size	 File Offset	 Comment 
+
+Finish: Fri Jun  5 05:31:12 2026
+
+0 FILES EXTRACTED
+	
+------------------------------------------------------------------
+
+Foremost finished at Fri Jun  5 05:31:12 2026
